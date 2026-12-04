@@ -1,6 +1,6 @@
 # Hi, I'm Ritesh Bande 👋
 
-**Full Stack Developer | DSA Enthusiast | Java** based in Nagpur, India.
+**Full Stack Developer | DSA Enthusiast | Java | Nagpur, India.
 I build web applications and AI-driven platforms, and I practice problem solving on LeetCode.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritesh-bande-7a804b324)
